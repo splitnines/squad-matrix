@@ -1,0 +1,67 @@
+# The order of bays within each zone is the rotation order.
+bays:
+  A: ["1", "2", "8/9", "3"]
+  B: ["4", "5", "6", "7"]
+
+# Times use 24-hour HH:MM. A null value creates an intentionally empty bay.
+# Each stop rotates the starting positions one bay to the right.
+days:
+  Friday:
+    lunch: "12:20"
+    sessions:
+      morning:
+        label: Morning Session
+        start: "09:00"
+        interval_minutes: 50
+        stops: 4
+        zones:
+          A: [101, 102, null, 106]
+          B: [104, null, 105, 103]
+      afternoon:
+        label: Afternoon Session
+        start: "13:20"
+        interval_minutes: 50
+        stops: 4
+        zones:
+          A: [104, null, 105, 103]
+          B: [101, 102, null, 106]
+
+  Saturday:
+    lunch: "11:50"
+    sessions:
+      morning:
+        label: Morning Session
+        start: "08:30"
+        interval_minutes: 50
+        stops: 4
+        zones:
+          A: [401, 402, 203, 204]
+          B: [205, 206, 207, 208]
+      afternoon:
+        label: Afternoon Session
+        start: "13:00"
+        interval_minutes: 50
+        stops: 4
+        zones:
+          A: [303, 304, 305, 306]
+          B: [401, 402, 307, 308]
+
+  Sunday:
+    lunch: "11:20"
+    sessions:
+      morning:
+        label: Morning Session
+        start: "08:00"
+        interval_minutes: 50
+        stops: 4
+        zones:
+          A: [501, 502, 307, 308]
+          B: [303, 304, 305, 306]
+      afternoon:
+        label: Afternoon Session
+        start: "12:30"
+        interval_minutes: 50
+        stops: 4
+        zones:
+          A: [205, 206, 207, 208]
+          B: [501, 502, 203, 204]
